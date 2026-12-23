@@ -4,6 +4,12 @@ A Chinese-language agent skill for Tencent Hunyuan 3D Studio. Includes a read-on
 
 面向 Codex、Antigravity 等助手的中文技能，处理腾讯混元 3D 网页版的单图建模、排队续跑、下载和验收。非腾讯官方项目。
 
+## 角色参考图预处理
+
+默认先用宿主已有的图生图工具（如 Nano Banana 或 ImageGen）润色原画，按需将坐姿、抱物等改成方便绑骨的自然 A 姿，再对照原图检查五官、服装、手指和轮廓。仅换白底不算完成。技能不自带生图模型，工具不可用时会停在上传前。生图服务与混元的额度分别计算。
+
+> 先用 Nano Banana 把这张抱书人物原画改成空手 A 姿，保留发饰和裙摆刺绣。检查双手与头发是否粘连，给我看修正前后对比，先不上传混元。
+
 ## 安装
 
 将仓库克隆到助手能读取的技能目录。例如在 PowerShell 中运行
@@ -27,7 +33,7 @@ git clone https://github.com/Yvainekuozyx-la/hunyuan-3d.git "$HOME/.agents/skill
 在仓库根目录使用 Python 3.9+，无需安装第三方包。先准备 UTF-8 任务记录文件 status.md。
 
 ```sh
-python scripts/check.py check refs/Character.png status.md
+python scripts/check.py check refs/ready/Character-v01.png status.md
 python scripts/check.py inspect raw_glb/Character.glb
 python scripts/check.py inspect raw_glb/Character.glb --faces 80000
 ```
