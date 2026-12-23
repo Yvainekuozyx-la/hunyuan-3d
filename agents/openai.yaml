@@ -1,4 +1,4 @@
 interface:
   display_name: "腾讯混元 3D"
   short_description: "核对混元免费次数和入队状态，生成带纹理的 3D 模型并验收 GLB"
-  default_prompt: "使用 $hunyuan-3d 核对当前任务、额度和资产后，按授权范围生成并检查 GLB。"
+  default_prompt: "使用 $hunyuan-3d 先用内置图生图润色角色并按需调整姿势，验图后按授权生成并检查 GLB。"
